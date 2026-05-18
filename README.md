@@ -1,0 +1,2 @@
+# ProgressaoAritmetica
+Exercício de POO .
